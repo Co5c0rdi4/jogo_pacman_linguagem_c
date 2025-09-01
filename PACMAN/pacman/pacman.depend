@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\gusta\onedrive\햞ea de trabalho\pacman\pacman\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1756471265 source:c:\users\gusta\onedrive\햞ea de trabalho\pacman\36_pac_man.c
+	<stdio.h>
+	<locale.h>
+	<stdlib.h>
+	<time.h>
+	"36_pac_man.h"
+	"mapa.h"
+	"ui.h"
+
+1756471880 c:\users\gusta\onedrive\햞ea de trabalho\pacman\36_pac_man.h
+
+1756471794 c:\users\gusta\onedrive\햞ea de trabalho\pacman\mapa.h
+
+1756471982 c:\users\gusta\onedrive\햞ea de trabalho\pacman\ui.h
+	"mapa.h"
+
+1756473792 source:c:\users\gusta\onedrive\햞ea de trabalho\pacman\mapa.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"mapa.h"
+
+1756472177 source:c:\users\gusta\onedrive\햞ea de trabalho\pacman\ui.c
+	<stdio.h>
+	<stdlib.h>
+	"ui.h"
+	"mapa.h"
+
